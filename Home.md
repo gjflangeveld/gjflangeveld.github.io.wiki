@@ -1,1 +1,4 @@
-Welcome to the gjflangeveld.github.io wiki!
+# Welkom op de pagina van Gaelle!
+
+* [Documenten](docs.google.com)
+* [Woordweb](mindmeister.com)
